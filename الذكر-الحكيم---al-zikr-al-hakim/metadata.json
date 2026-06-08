@@ -1,0 +1,8 @@
+{
+  "name": "Al-Zikr Al-Hakim",
+  "description": "A beautiful, AI-enhanced Holy Quran application featuring reading, listening, and intelligent semantic search and tafsir powered by Gemini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

@@ -1,0 +1,41 @@
+import { 
+  BookOpen, 
+  Search, 
+  MessageCircle, 
+  Play, 
+  Pause, 
+  ChevronLeft, 
+  X, 
+  Sparkles, 
+  Menu, 
+  Moon, 
+  Sun,
+  Volume2,
+  Info,
+  ArrowLeft,
+  Send,
+  Bot,
+  User,
+  Palette
+} from 'lucide-react';
+
+export { 
+  BookOpen, 
+  Search, 
+  MessageCircle, 
+  Play, 
+  Pause, 
+  ChevronLeft, 
+  X, 
+  Sparkles, 
+  Menu, 
+  Moon, 
+  Sun,
+  Volume2,
+  Info,
+  ArrowLeft,
+  Send,
+  Bot,
+  User,
+  Palette
+};
